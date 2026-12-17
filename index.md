@@ -156,13 +156,37 @@ An extremely revolutionary feature of LINE, was its ability to text and call peo
 11. Atlus, *Persona 5*. Key artwork.
 
 
-## Further reading
+## Further Reading
 
-- [Tamaki Mihic, *Re-imagining Japan after Fukushima* (ANU Press, open access)](https://press.anu.edu.au/publications/series/asian-studies/re-imagining-japan-after-fukushima)
-- [Tamaki Tokita, “The Post-3/11 Quest for True Kizuna”](https://apjjf.org/2015/13/6/tamaki-tokita/4283)
-- [Julian Sedgwick's notes on *Tsunami Girl*](https://juliansedgwick.co.uk/books/tsunami_girl/)
-- [Hiromi Kawakami, “God Bless You, 2011” (Granta)](https://granta.com/god-bless-you-2011/)
-- [Theodore C. Bestor, “Disasters, Natural and Unnatural”](https://doi.org/10.1017/S0021911813001770)
-- [From “KAMISAMA” (Hiromi Kawakami) to “KAMISAMA 2011” : The changings of interpretation after〈3.11〉and the universe of the story](https://cir.nii.ac.jp/crid/1390294197693163904)
+The following works provide additional context for understanding the literary, cultural, and social responses to the 2011 Tōhoku earthquake, tsunami, and Fukushima Daiichi nuclear disaster. They include primary literary materials, author commentary, and scholarly studies of post-3/11 Japanese society and literature.
+
+### Literary works and author commentary
+
+- [**Hiromi Kawakami, “God Bless You, 2011” (*Granta*, 2012)](https://granta.com/god-bless-you-2011/)**
+  
+  An English translation of *Kamisama 2011*, accompanied by Kawakami's reflections on revisiting her original 1993 story. Particularly useful for understanding the author's intentions and the relationship between the two versions.
+
+- [**Julian Sedgwick, *Tsunami Girl*: Author's Notes](https://www.juliansedgwick.co.uk/books/tsunami_girl/)**
+  
+  Sedgwick's official page introduces the novel and its development, including its combination of prose and manga illustrations by Chie Kutsuwada. A useful companion to the discussion of storytelling, memory, and the representation of disaster in *Tsunami Girl*.
+
+### Critical scholarship and historical context
+
+- [**Tamaki Mihic, *Re-imagining Japan after Fukushima* (ANU Press, 2020)](https://press.anu.edu.au/publications/series/asian-studies/re-imagining-japan-after-fukushima)**
+  
+  An open-access scholarly monograph examining how Japanese literature and popular culture represented national identity after 3/11. Its discussion of *Kamisama 2011* is particularly relevant to questions of social cohesion, cultural identity, and Japan's imagined future.
+
+- [**Tamaki Tokita, “The Post-3/11 Quest for True Kizuna: *Shi no Tsubute* by Wagō Ryōichi and *Kamisama 2011* by Kawakami Hiromi” (*The Asia-Pacific Journal: Japan Focus*, 2015)](https://apjjf.org/2015/13/6/tamaki-tokita/4283)**
+  
+  Examines how post-disaster literature reconsiders *kizuna* (絆), commonly translated as “bonds” or “human connections.” Tokita's analysis of *Kamisama 2011* offers a useful framework for considering relationships between people, nature, and future generations.
+
+- [**Theodore C. Bestor, “Disasters, Natural and Unnatural: Reflections on March 11, 2011, and Its Aftermath” (*The Journal of Asian Studies* 72, no. 4, 2013)](https://doi.org/10.1017/S0021911813001770)**
+  
+  Provides an anthropological perspective on the disaster and its aftermath, considering the relationship between natural events, institutional failures, and their broader social consequences. Useful historical and social context for the literary works discussed here.
+
+- [**Yurie Suzuki, “From *Kamisama* to *Kamisama 2011*: Changes in Language and the Story World after 3.11” (2016)](https://cir.nii.ac.jp/crid/1390294197693163904)**
+  
+  A Japanese-language academic study examining how Kawakami's rewriting transforms both the language and fictional world of the original story. Particularly relevant to the comparison of everyday details, radiation, and the altered meaning of ordinary experiences after the disaster.
+
 
 
