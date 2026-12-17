@@ -5,12 +5,12 @@ remote_theme: daviddarnes/alembic@main
 # Site information
 title: "Literature Assignment"
 description: "A literary analysis and critical reflection."
-url: "https://YOUR-USERNAME.github.io"
-baseurl: "/YOUR-REPOSITORY"
+url: "https://tailsguy.github.io"
+baseurl: "/JAS300_PostWarIdentity"
 lang: en-US
 
 author:
-  name: "Your Name"
+  name: "Joshua Strachan, Danik Vodnev"
 
 # Plugins
 plugins:
