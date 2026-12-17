@@ -70,7 +70,7 @@ Similarly to Barefoot Gen's depictions of survival in the immediate aftermath, Y
 Tsunami Girl's hybrid format works to its benefit. Perhaps in retrospect towards eras of the past, visuals express the feelings associated with it more aptly. Sedgwick and Kutsuwada take turns expressing the story, descriptive when most important, and indicative with artwork, when pictures outweigh even one thousand words. We feel as though the art of the comic is the ability to visually convey to the reader emotion. The description in tandem with the visual combine into a fully fledged understanding and sympathy of the character.
 
 <figure>
-  <img src="{{ '/assets/images/71rvVu4yMoL._AC_UF1000,1000_QL80_.jpg' | relative_url }}"
+  <img src="{{ '/assets/images/tsunami.jpg' | relative_url }}"
        alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
   <
