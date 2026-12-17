@@ -3,7 +3,7 @@
 remote_theme: daviddarnes/alembic@main
 
 # Site information
-title: "Literature Assignment"
+title: "Our Assessment on 3/11"
 description: "A literary analysis and critical reflection."
 url: "https://tailsguy.github.io"
 baseurl: "/JAS300_PostWarIdentity"
@@ -31,7 +31,7 @@ permalink: pretty
 
 # Navigation
 navigation_header:
-  - title: Article
+  - title: 3/11 Earthquake Analysis
     url: /
 
 # Page defaults
