@@ -167,7 +167,8 @@ We also touch briefly on how this and other disasters have and go far beyond the
 
 ## Further Reading
 
-The following works provide additional context for understanding the literary, cultural, and social responses to the 2011 Tōhoku earthquake, tsunami, and Fukushima Daiichi nuclear disaster. They include primary literary materials, author commentary, and scholarly studies of post-3/11 Japanese society and literature.
+The following works provide additional context for understanding the literary, cultural, and social responses to the 2011 Tōhoku earthquake, tsunami, and Fukushima Daiichi nuclear disaster.
+These include some basic, primary literary materials, author commentaries, and other scholarly studies of post-3/11 Japanese society and literature.
 
 ### Literary works and author commentary
 
