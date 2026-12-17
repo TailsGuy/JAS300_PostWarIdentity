@@ -83,7 +83,8 @@ It's extremely potent and effective in proses that seek to exclaim rather than w
 There were cultural shockwaves born from 3/11 that didn't stop at literature, they changed how things work in pop culture, the news, safety, and even tel-communication.
 
 
-The Creative Pivot: Atlus, famous for its masterclass line up of role playing games, notably Shin Megami Tensei and Persona, had its lead director Katsura Hashino change directions after the incident. In 2011, Persona 5, the next behemoth from the company, was intended as lighthearted backpacking adventure across Japan and around the world—a story about self-discovery on the open road. However after 3/11, the developers felt that premise no longer rang as true. Hashino, reeling from the the real-world fallout, scrapped the globe-trotting trip. Hashino reflects on this with an interview from 4Gamer.
+# The Creative Pivot:
+Atlus, famous for its masterclass line up of role playing games, notably Shin Megami Tensei and Persona, had its lead director Katsura Hashino change directions after the incident. In 2011, Persona 5, the next behemoth from the company, was intended as lighthearted backpacking adventure across Japan and around the world—a story about self-discovery on the open road. However after 3/11, the developers felt that premise no longer rang as true. Hashino, reeling from the the real-world fallout, scrapped the globe-trotting trip. Hashino reflects on this with an interview from 4Gamer.
 
 
 > **Hashino:** While working on *Persona 4 Golden*, I tested several different ideas, but in the midst of thinking a lot, the Great East Japan Earthquake struck (also known as the 2011 Tōhoku earthquake). I felt that, at once, my mood about Japan had changed as I rethought things. I wanted to refocus on Japan rather than direct my feelings to the outside world.
@@ -112,7 +113,9 @@ Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, an
 
 
 
-The Rise of LINE: When the earthquake hit, phone lines and and cellular voice networks across Japan, millions of people were left unable to reach their families. Engineers at NHN Japan (the Japanese subsidiary of South Korea’s Naver Corporation) watched the crisis unfold and noticed that data-based internet services still worked even when traditional calls failed. In just a few months, they built a simple, mobile-first messaging app designed to keep loved ones connected during emergencies—complete with "read" receipts so you’d know your message actually got through. 
+# The Rise of LINE:
+
+When the earthquake hit, phone lines and and cellular voice networks across Japan, millions of people were left unable to reach their families. Engineers at NHN Japan (the Japanese subsidiary of South Korea’s Naver Corporation) watched the crisis unfold and noticed that data-based internet services still worked even when traditional calls failed. In just a few months, they built a simple, mobile-first messaging app designed to keep loved ones connected during emergencies—complete with "read" receipts so you’d know your message actually got through. 
 
 
 An extremely revolutionary feature of LINE, was its ability to text and call people from their smartphones through an existing web data plan. As Business Insider puts this, it entails chatting over the internet rather than via the phone, thus users aren't charged for a phone call. At the time users either used e-mail for communication, or SMS services, which charged a fee for every message sent.
@@ -130,6 +133,12 @@ An extremely revolutionary feature of LINE, was its ability to text and call peo
     <sup>1</sup>
   </figcaption>
 </figure>
+
+## Final Thoughts
+
+The differences in how we represent our tragedies give interesting stories.
+The reverberations of 3/11, have been described and displayed in various ways over the years, and our selections Kamisama 2011 and Tsunami Girl showcase opposites of the spectrum, yet excellency in showcasing their commonality.
+We also touch briefly on how this and other disasters have and go far beyond the texts themselves. They linger in the small things. They affect our creative processes, and even our communication methods.
 
 ## Notes & Bibliography
 
