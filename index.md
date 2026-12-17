@@ -36,7 +36,15 @@ In 1993/1994, Hiromi Kawakami debuted with "Kamisama", a light-hearted and surre
   <img src="{{ '/assets/images/71rvVu4yMoL._AC_UF1000,1000_QL80_.jpg' | relative_url }}"
        alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
-
+  <
+  figcaption>
+    The cover art for <em>Kamisama 2011</em>.
+    <span class="figure-credit">
+      Source: Kodansha
+    </span>
+    <sup>1</sup>
+  </figcaption>
+</figure>
 
 In Kamisama 2011, the woman and the bear still enjoy their leisure. However, this time around it is set in the year the incident. There is a difference in how things play out, before the woman leaves, she checks the *daily radiation* levels on the news. The implications are immediately understood. It promptly advises against children and pregnant women being outside. She puts on her protective wear and muses about the how much radiation she and the bear will be poisoned by, just from enjoying the day outside.
 
@@ -61,6 +69,19 @@ Similarly to Barefoot Gen's depictions of survival in the immediate aftermath, Y
 
 Tsunami Girl's hybrid format works to its benefit. Perhaps in retrospect towards eras of the past, visuals express the feelings associated with it more aptly. Sedgwick and Kutsuwada take turns expressing the story, descriptive when most important, and indicative with artwork, when pictures outweigh even one thousand words. We feel as though the art of the comic is the ability to visually convey to the reader emotion. The description in tandem with the visual combine into a fully fledged understanding and sympathy of the character.
 
+<figure>
+  <img src="{{ '/assets/images/71rvVu4yMoL._AC_UF1000,1000_QL80_.jpg' | relative_url }}"
+       alt="Persona 5 key art"
+       style="width: 100%; max-width: 750px; height: auto;">
+  <
+  figcaption>
+    Some pages from <em>Tsunami Girl</em>.
+    <span class="figure-credit">
+      Sedgwick and Kutsuwada 
+    </span>
+    <sup>1</sup>
+  </figcaption>
+</figure>
 
 It's extremely potent and effective in proses that seek to exclaim rather than whisper. This work screams and mourns, holding the reader's hands and point at the tragedy Yuki and friends find themselves in. It quite convincingly has us feel for them too. This can be paralleled with the Godzilla series, especially recent adaptation Minus One, acclaimed for its emotional grip. Kamisama 2011 and Tsunami Girl both represent a common theme of disaster, however their methods are as different as effective (greatly).
 
