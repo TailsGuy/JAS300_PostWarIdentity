@@ -64,16 +64,20 @@ Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, an
 
 
 <figure>
-  <img src="{{ '/assets/images/9hbxbzmyrdk71.jpg' | relative_url }}"
-       alt="Persona 5, Atlus, 2016; Key art."
+  <img src="{{ '/assets/images/images.jpg' | relative_url }}"
+       alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
 
   <figcaption>
-    The key art for Persona 5
-    Source: Atlus, 2016, PlayStation 3, PlayStation 4
+    The key art for <em>Persona 5</em>.
+    <span class="figure-credit">
+      Source: Atlus, 2016, PlayStation 3 and PlayStation 4.
+    </span>
     <sup>1</sup>
   </figcaption>
 </figure>
+
+
 
 The Rise of LINE: When the earthquake hit, phone lines and and cellular voice networks across Japan, millions of people were left unable to reach their families. Engineers at NHN Japan (the Japanese subsidiary of South Korea’s Naver Corporation) watched the crisis unfold and noticed that data-based internet services still worked even when traditional calls failed. In just a few months, they built a simple, mobile-first messaging app designed to keep loved ones connected during emergencies—complete with "read" receipts so you’d know your message actually got through. 
 
