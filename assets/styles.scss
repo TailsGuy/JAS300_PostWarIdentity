@@ -1,16 +1,28 @@
+
 ---
 ---
 
 @import "alembic";
 
-// Reduce the size of all figure captions
+// Figure spacing
+figure {
+  margin-top: 2rem !important;
+  margin-bottom: 2rem !important;
+}
+
+// Space after photographs
+figure + p {
+  margin-top: 1.5rem !important;
+}
+
+// Caption styling
 figure figcaption {
   font-size: 0.75rem !important;
   line-height: 1.5;
   color: #777;
 }
 
-// Make source attributions smaller still
+// Source attribution
 figure figcaption .figure-credit {
   display: block;
   font-size: 0.65rem !important;
