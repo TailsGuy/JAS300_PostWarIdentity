@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "After 3/11: Memory, Nature, and Recovery in Tsunami Girl and Kamisama"
+title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
 ---
@@ -11,24 +11,18 @@ description: "A literature assignment considering Tsunami Girl, Kamisama, and Ka
   Keep the final article within your instructor's 2,000-word limit.
 -->
 
-# After 3/11: Memory, Nature, and Recovery in *Tsunami Girl* and *Kamisama*
 
 *Comparing Julian Sedgwick and Chie Kutsuwada's* Tsunami Girl *with Hiromi Kawakami's* Kamisama *and* Kamisama 2011.
-
-> **Central question:** How do these works represent the relationship between catastrophe, ordinary life, human and nonhuman relationships, and the possibility of recovery?
 
 ## Introduction
 
 **Develop this section (approximately 150–200 words).**
 
-Introduce the three works and explain why reading them together is useful. Establish that 3/11 refers to the Great East Japan Earthquake and the connected tsunami and Fukushima Daiichi nuclear accident of 11 March 2011. Avoid treating the earthquake, tsunami, and nuclear accident as one undifferentiated event: they were connected, but their causes and consequences were different.
+On 11th March, 2011, a catastrophe unmatched brought Japan’s Tōhoku to its knees. A trifecta of staggering scale: a magnitude 9.0 earthquake, a tsunami that wiped out miles of coastline, and a Level 7 nuclear meltdown at the Fukushima Daiichi power plant.
 
-A possible direction for your own argument is to compare two literary strategies:
+The scale of the event is a large conversation in of itself, however the focus of this article is the aftermath. There is a phenomena with events this consequential, the consequences being the mark it leaves not only on the earth we walk on but the people who walk on it, how they speak, how they remember and reflect. You'll find this to be true with many terrors, Hurricane Katrina, Hurricane Dorian, an recently the Venezuelan earthquake of 24th June this year. In a short interval of time, hundreds of thousands of people were displaced, and rural communities were put into emergency housing. On top of that, a demon Japan knows well ---Radiation--- had contaminated the surroundings of Fukushima.
 
-- *Tsunami Girl* represents disaster through a young protagonist's experience, combining prose, manga, folklore, and a coming-of-age narrative.
-- *Kamisama 2011* returns to the structure of an earlier story and changes small details so that the reader feels how thoroughly the disaster has altered everyday life.
-
-Use the introduction to state what your comparison will demonstrate. Do not simply list the books.
+So naturally, in the weeks and years that followed, Japanese society had to grapple with more than the physical fallout. The Japanese looked back on the crater it left in their land, and hearts. This article focuses on two pieces of literature, and other effects of Tohoku in Japanese society.
 
 ## Historical context: Tōhoku and 3/11
 
