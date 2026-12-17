@@ -3,6 +3,7 @@ layout: page
 title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
+feature_image: "/assets/images/images.jpg"
 ---
 
 <!--
@@ -53,17 +54,15 @@ There were cultural shockwaves born from 3/11 that didn't stop at literature, th
 
 The Creative Pivot: Atlus, famous for its masterclass line up of role playing games, notably Shin Megami Tensei and Persona, had its lead director Katsura Hashino change directions after the incident. In 2011, Persona 5, the next behemoth from the company, was intended as lighthearted backpacking adventure across Japan and around the world—a story about self-discovery on the open road. However after 3/11, the developers felt that premise no longer rang as true. Hashino, reeling from the the real-world fallout, scrapped the globe-trotting trip. Hashino reflects on this with an interview from 4Gamer.
 
-Hashino:
-While working on Persona 4 Golden, I tested several different ideas, but in the midst of thinking a lot, the Great East Japan Earthquake struck (aka the 2011 Tōhoku earthquake). I felt that at once, my mood about Japan had changed as I rethought things.. I wanted to refocus on Japan rather than direct my feelings to the outside world.
-
-4Gamer:
-Certainly, you went on your own journey! Thus you remain settled into place and considered the atmosphere that surrounds you.
-
-Hashino:
-Yes. Since Persona is a contemporary drama involving juveniles, or rather society, and you get the feeling that the mindset of the people of Japan had changed, we felt we had no choice but to change the concept of the project. From this point on, we had no intention to fly around the world, and started to look at the adventurous spirit of the human mind instead. “Don’t remain how you are, try something different.” So, by connecting the idea of an inner revolution to the theme of the game, a new idea came about.
-Instead, they anchored the game in Tokyo and turned it into a sharp, rebellious critique of modern Japanese society, following the Phantom Thieves as they force corrupt adults to confront their own accountability.
+> **Hashino:** While working on *Persona 4 Golden*, I tested several different ideas, but in the midst of thinking a lot, the Great East Japan Earthquake struck (also known as the 2011 Tōhoku earthquake). I felt that, at once, my mood about Japan had changed as I rethought things. I wanted to refocus on Japan rather than direct my feelings to the outside world.
+>
+> **4Gamer:** Certainly, you went on your own journey! Thus you remain settled into place and considered the atmosphere that surrounds you.
+>
+> **Hashino:** Yes. Since *Persona* is a contemporary drama involving juveniles, or rather society, and you get the feeling that the mindset of the people of Japan had changed, we felt we had no choice but to change the concept of the project. From this point on, we had no intention of flying around the world, and started to look at the adventurous spirit of the human mind instead. "Don't remain how you are, try something different." So, by connecting the idea of an inner revolution to the theme of the game, a new idea came about.
 
 Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, and one of the greatest RPGs ever made.
+
+
 
 The Rise of LINE: When the earthquake hit, phone lines and and cellular voice networks across Japan, millions of people were left unable to reach their families. Engineers at NHN Japan (the Japanese subsidiary of South Korea’s Naver Corporation) watched the crisis unfold and noticed that data-based internet services still worked even when traditional calls failed. In just a few months, they built a simple, mobile-first messaging app designed to keep loved ones connected during emergencies—complete with "read" receipts so you’d know your message actually got through. 
 
