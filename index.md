@@ -3,7 +3,7 @@ layout: page
 title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
-feature_image: "/assets/images/images.jpg"
+feature_image: "/assets/images/header.jpg"
 ---
 
 <!--
