@@ -24,85 +24,32 @@ The scale of the event is a large conversation in of itself, however the focus o
 
 So naturally, in the weeks and years that followed, Japanese society had to grapple with more than the physical fallout. The Japanese looked back on the crater it left in their land, and hearts. This article focuses on two pieces of literature, and other effects of Tohoku in Japanese society.
 
-## Historical context: Tōhoku and 3/11
+## Kamisama 2011: When the World Looks the Same, But Nothing Is
 
-**Develop this section (approximately 250–300 words).**
+There's a type of story that can only be written while the iron's still hot. From writers who haven't had the time to have their raw emotion mature and ripe over time. Stories like this are extremely valuable, it allows the reader to be inserted in the immediate thought of the tragedy. Literatures that describe the feeling of the Titanic sinking, or being stuck in the roof of a building flooded from a Category 5 storm. Kamisama 2011 remixes the original Kamisama, in a stark way.
 
-On 11 March 2011, a magnitude 9.0 earthquake struck off northeastern Honshū. The earthquake generated a devastating tsunami along the Pacific coast. In Fukushima, the tsunami overwhelmed the Fukushima Daiichi nuclear power station's coastal protections and the loss of electrical power and cooling led to reactor meltdowns and the release of radioactive material. The result is often described as a compound or triple disaster: earthquake, tsunami, and nuclear accident.[^1]
+In 1993/1994, Hiromi Kawakami debuted with "Kamisama", a light-hearted and surrealist short story about a woman whose neighbor happens to be a bear. It's a charming, short and sweet read that is greatly beloved. The story consists of the woman and the bear enjoying the day, eating snacks, walking around and retiring for the day. However, Kawakami returns almost twenty years later and distorts her work, making a new story with the same general structure but with haunting edits across the board.
 
-The consequences were not limited to immediate physical destruction. Communities faced displacement, interrupted livelihoods, damaged infrastructure, uncertainty about radiation, and long processes of recovery. The nuclear accident also made the disaster different from a tsunami alone: contamination and public concern about exposure could not be understood only through visible damage to buildings and coastlines.
+In Kamisama 2011, the woman and the bear still enjoy their leisure. However, this time around it is set in the year the incident. There is a difference in how things play out, before the woman leaves, she checks the *daily radiation* levels on the news. The implications are immediately understood. It promptly advises against children and pregnant women being outside. She puts on her protective wear and muses about the how much radiation she and the bear will be poisoned by, just from enjoying the day outside.
 
-Consider these wider circumstances when writing:
+So little changed. Though, we suppose that it examines the true unfortunate circumstance of nuclear fallout, that there is no dramatic change in appearance, not immediately. It's the invisible death.  The grass is still green, the river still sparkles, the day the woman and bear try to enjoy is a day worth enjoying on paper, however it is silently, fundamentally, poisonous. The story emphasises the contaminated soils, the consideration of whether your surroundings are safe at all, and more.
 
-- **Tōhoku and the centre:** The disaster exposed tensions between the northeastern region and Japan's political and economic centre. Mihic notes the significance of Fukushima's role in supplying electricity to Tokyo, while local communities bore the consequences of the nuclear accident.[^2]
-- **Displacement and community:** Evacuation and relocation disrupted neighbourhoods, family connections, and relationships to local places.
-- **Radiation and uncertainty:** Unlike the visible destruction caused by the tsunami, radiation raised questions about invisible risk, measurement, food, land, and the future.
-- **Public narratives of resilience:** The word *kizuna* (絆, bonds or ties) became prominent after 3/11. It expressed mutual support, but scholars also question whether celebratory language about national unity could obscure inequality, disagreement, or failures of public institutions.[^3]
-- **Memory and representation:** Literature could address experiences that a short news report or official account might not capture, including grief, alienation, ambivalence, and changes to ordinary routines.
+Most curiously, Kawakami dubs the nuclear disaster as ano koto (あのこと), meaning "that thing".
 
-**Your discussion:** Which of these circumstances are most important to understanding the two post-3/11 works? Explain why, rather than trying to include every point.
+Perhaps, you could apply this story to any catastrophe. That things change on the dime, even if it may not be immediately perceivable. And that life goes on, the characters and thus people adapt accordingly, and continue to live life. The woman and bear continue on. Musing, rather than mourning, after some time, 
 
-## *Tsunami Girl*: survival, identity, and storytelling
+## *Tsunami Girl*: How we reflect years later, and how manga adapts what words cannot.
 
-**Develop this section (approximately 250–300 words).**
+Fast forward ten years to 2021, and Tsunami Girl approaches the tragedy from a completely different angle. Japan is no stranger to manga depictions of disaster, famously Barefoot Gen does a similar thing with the Nuclear bombings in the 1940s. This story written by British author Julian Sedgwick and illustrated by Japanese manga artist Chie Kutsuwada, isn't as unassuming and subtle a conversation as Kawakami's work, it's quite the honed, emotional story.
 
-*Tsunami Girl* was written by Julian Sedgwick and illustrated by Chie Kutsuwada. Guppy Books published it in March 2021. It combines prose and manga in a single volume.[^4]
+The story follows Yūki, a half-Japanese, half-British teenager visiting her grandfather, who is a famous manga artist on the Tōhoku coast, right before the tsunami crashes against the coast.
+Similarly to Barefoot Gen's depictions of survival in the immediate aftermath, Yūki survives, and finds herself wandering around in a devastated landscape alongside Taka, a boy who has lost everything, and Half-Moon, a spirit who has come straight from her grandfather’s comic. Together, they trek toward the eerie, abandoned exclusion zone near Fukushima to find Jīchan.
 
-The story follows Yūki Hara Jones, a Japanese-British teenager who travels from the United Kingdom to stay with her grandfather on the Fukushima coast. The earthquake, tsunami, and nuclear disaster interrupt her visit; her grandfather is lost, and Yūki must confront the consequences of the disaster and the uncertainty surrounding him. The story also follows her return to Japan and her attempts to make sense of what happened.[^5]
+Tsunami Girl's hybrid format works to its benefit. Perhaps in retrospect towards eras of the past, visuals express the feelings associated with it more aptly. Sedgwick and Kutsuwada take turns expressing the story, descriptive when most important, and indicative with artwork, when pictures outweigh even one thousand words. We feel as though the art of the comic is the ability to visually convey to the reader emotion. The description in tandem with the visual combine into a fully fledged understanding and sympathy of the character.
 
-Points to investigate in your own reading:
-
-- **A young person's perspective:** How does Yūki's age shape the reader's understanding of disaster? Does the coming-of-age structure make recovery a question of identity as well as physical survival?
-- **Mixed identity and belonging:** Yūki's Japanese-British background can be considered alongside her experiences of belonging and exclusion. How does she relate to Japan, the United Kingdom, and her family?
-- **Prose and manga:** What can Kutsuwada's visual storytelling communicate that prose alone might not? Consider changes in pacing, visual symbolism, silence, perspective, and the relationship between the realistic and imagined parts of the narrative.
-- **Folklore and ghosts:** The work draws on Japanese folklore and ghost-story traditions. How might these traditions offer a language for grief, memory, and relationships with people who are missing or dead?
-- **Stories as a means of recovery:** Sedgwick describes the novel as concerned with how stories can either trap people or help them live more freely after catastrophe.[^6] Test this idea against particular scenes rather than accepting it as the book's only meaning.
-
-**Your discussion:** Does the novel present recovery as returning to the way life was before 3/11, or as learning to live in a world that has permanently changed?
-
-## *Kamisama* and *Kamisama 2011*: the changed meaning of an ordinary walk
-
-**Develop this section (approximately 350–400 words).**
-
-Kawakami's original *Kamisama* is a short, fairy-tale-like story in which the first-person narrator goes for a walk with a friendly bear who lives nearby. Its quiet, everyday premise allows the relationship between the narrator and the bear to develop through small gestures and observations.
-
-In *Kamisama 2011*, Kawakami rewrites the earlier story while retaining much of its basic structure. The walk and the central characters remain, but the setting has been transformed by the nuclear disaster. The narrator's world includes radiation measurements and protective precautions; the characters' ordinary activities are now shaped by contamination and uncertainty. The disaster is referred to indirectly as *ano koto*—“that thing”—rather than being repeatedly named.[^7]
-
-Points to investigate:
-
-- **Rewriting as a record of trauma:** Why retain the earlier story's structure instead of writing an entirely new plot? What does the reader notice because the two versions can be compared?
-- **The force of small details:** Examine the altered references to protective clothing, radiation, food, children, and the surrounding environment. How do these details change the emotional atmosphere of an otherwise familiar walk?
-- **The unsaid disaster:** What is the effect of calling 3/11 “that thing”? Does indirect language suggest shock, difficulty speaking, or the way a disaster becomes part of daily life?
-- **The bear and *kizuna*:** The bear's neighbourly gestures can be read as an expression of connection and care. Does the narrator recognise or reciprocate those gestures? What might the bear represent beyond a literal animal?
-- **Nature and technology:** The story's references to uranium and radioactive elements disturb its fairy-tale atmosphere. How does this contrast challenge the idea that modern technology can always control nature?
-
-Mihic argues that the rewritten story makes the original newly difficult to read innocently: once the post-3/11 version exists, the earlier story's apparently ordinary world is seen differently.[^8]
-
-**Your discussion:** Is the most important change in *Kamisama 2011* the physical environment, the characters' relationships, or the reader's knowledge of what has happened? Support your answer with details from both versions.
+It's extremely potent and effective in proses that seek to exclaim rather than whisper. This work screams and mourns, holding the reader's hands and point at the tragedy Yuki and friends find themselves in. It quite convincingly has us feel for them too. This can be paralleled with the Godzilla series, especially recent adaptation Minus One, acclaimed for its emotional grip. Kamisama 2011 and Tsunami Girl both represent a common theme of disaster, however their methods are as different as effective (greatly).
 
 ## Comparison: different forms of remembering
-
-**Develop this section (approximately 250–300 words).**
-
-The works differ in genre, audience, and narrative method, but both ask how people continue living after an event that changes their relationship with place, nature, and other people.
-
-| Point of comparison | *Tsunami Girl* | *Kamisama 2011* |
-|---|---|---|
-| Narrative approach | Coming-of-age story combining prose and manga | A short story rewritten from a pre-disaster original |
-| Main perspective | A teenager negotiating loss, identity, and belonging | A narrator whose ordinary world is altered by the nuclear aftermath |
-| Role of the past | Family memory, folklore, and the search for a missing grandfather | The earlier *Kamisama* becomes a point of comparison |
-| Relationship with nature | Coast, tsunami, folklore, ghosts, and the natural world | Bear, river, radiation, and the consequences of nuclear technology |
-| Recovery | Survival, storytelling, and the possibility of living again | The recognition that ordinary life has been permanently changed |
-
-Questions for a comparative argument:
-
-1. Which work gives a more direct representation of the disaster, and which relies more heavily on implication?
-2. How do the works represent people who are absent, missing, displaced, or difficult to reach?
-3. Do folklore and the supernatural make disaster easier to approach, or do they emphasise what cannot be explained?
-4. How do the works complicate the public language of *kizuna* and resilience?
-5. What does each form—illustrated narrative versus rewritten short fiction—make possible?
-
-Avoid treating either work as a documentary record of every survivor's experience. They are literary constructions, and their value lies partly in the particular perspectives and forms they choose.
 
 ## Conclusion
 
@@ -155,6 +102,7 @@ Tokita, Tamaki. “The Post-3/11 Quest for True Kizuna—Shi no Tsubute by Wagō
 - [Julian Sedgwick's notes on *Tsunami Girl*](https://juliansedgwick.co.uk/books/tsunami_girl/)
 - [Hiromi Kawakami, “God Bless You, 2011” (Granta)](https://granta.com/god-bless-you-2011/)
 - [Theodore C. Bestor, “Disasters, Natural and Unnatural”](https://doi.org/10.1017/S0021911813001770)
+- [From “KAMISAMA” (Hiromi Kawakami) to “KAMISAMA 2011” : The changings of interpretation after〈3.11〉and the universe of the story](https://cir.nii.ac.jp/crid/1390294197693163904)
 
 <!--
   FINAL CHECKS:
