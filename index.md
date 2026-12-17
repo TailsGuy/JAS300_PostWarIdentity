@@ -3,7 +3,7 @@ layout: page
 title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
-feature_image: "/assets/images/images.jpg"
+feature_image: "/JAS300_PostWarIdentity/assets/images/images.jpg"
 ---
 
 <!--
@@ -64,7 +64,7 @@ Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, an
 
 
 <figure>
-  <img src="{{ '/assets/images/99hbxbzmyrdk71.jpg' | relative_url }}"
+  <img src="{{ '/assets/images/9hbxbzmyrdk71.jpg' | relative_url }}"
        alt="Persona 5, Atlus, 2016; Key art."
        style="width: 100%; max-width: 750px; height: auto;">
 
