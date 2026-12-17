@@ -3,7 +3,7 @@ layout: page
 title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
-feature_image: "/assets/images/header.jpg"
+feature_image: "/assets/images/images.jpg"
 ---
 
 <!--
@@ -63,6 +63,17 @@ The Creative Pivot: Atlus, famous for its masterclass line up of role playing ga
 Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, and one of the greatest RPGs ever made.
 
 
+<figure>
+  <img src="{{ '/assets/images/99hbxbzmyrdk71.jpg' | relative_url }}"
+       alt="Persona 5, Atlus, 2016; Key art."
+       style="width: 100%; max-width: 750px; height: auto;">
+
+  <figcaption>
+    The key art for Persona 5
+    Source: Atlus, 2016, PlayStation 3, PlayStation 4
+    <sup>1</sup>
+  </figcaption>
+</figure>
 
 The Rise of LINE: When the earthquake hit, phone lines and and cellular voice networks across Japan, millions of people were left unable to reach their families. Engineers at NHN Japan (the Japanese subsidiary of South Korea’s Naver Corporation) watched the crisis unfold and noticed that data-based internet services still worked even when traditional calls failed. In just a few months, they built a simple, mobile-first messaging app designed to keep loved ones connected during emergencies—complete with "read" receipts so you’d know your message actually got through. 
 
