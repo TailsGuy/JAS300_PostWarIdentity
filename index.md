@@ -6,13 +6,6 @@ description: "A literature assignment considering Tsunami Girl, Kamisama, and Ka
 feature_image: "/JAS300_PostWarIdentity/assets/images/tohoku_ya.jpg"
 ---
 
-<!--
-  WRITING SCAFFOLD — not a finished essay.
-  Develop each section in your own words, using the assigned editions.
-  Keep the final article within your instructor's 2,000-word limit.
--->
-
-
 *Comparing Julian Sedgwick and Chie Kutsuwada's* Tsunami Girl *with Hiromi Kawakami's* Kamisama *and* Kamisama 2011.
 
 ## Introduction
@@ -140,38 +133,30 @@ An extremely revolutionary feature of LINE, was its ability to text and call peo
   </figcaption>
 </figure>
 
+## Notes & Bibliography
 
-## Notes
+1. Japan Meteorological Agency, “Information on the 2011 Great East Japan Earthquake,” March 11, 2011, https://www.jma.go.jp/jma/en/2011_Earthquake/Information_on_2011_Earthquake.html; Japan Ministry of the Environment, “International Nuclear and Radiological Event Scale (INES),” March 31, 2024, https://www.env.go.jp/en/chemi/rhm/basic-info/2024/06-02-04.html.
 
-[^1]: Theodore C. Bestor, “Disasters, Natural and Unnatural: Reflections on March 11, 2011, and Its Aftermath,” *The Journal of Asian Studies* 72, no. 4 (November 2013): 763–82, https://doi.org/10.1017/S0021911813001770.
+2. Reconstruction Agency, Government of Japan, “Great East Japan Earthquake,” accessed December 17, 2026, https://www.reconstruction.go.jp/english/topics/GEJE/.
 
-[^2]: Tamaki Mihic, *Re-imagining Japan after Fukushima* (Canberra: ANU Press, 2020), chap. 2, “Sustainable Japan,” https://doi.org/10.22459/RJF.2020.
+3. Hiromi Kawakami, “God Bless You, 2011,” translated by Ted Goossen and Motoyuki Shibata, *Granta* 118 (March 20, 2012), https://granta.com/god-bless-you-2011/.
 
-[^3]: Tamaki Tokita, “The Post-3/11 Quest for True Kizuna—Shi no Tsubute by Wagō Ryōichi and Kamisama 2011 by Kawakami Hiromi,” *The Asia-Pacific Journal: Japan Focus* 13, issue 7, no. 7 (February 16, 2015), https://apjjf.org/2015/13/6/tamaki-tokita/4283.
+4. Julian Sedgwick, *Tsunami Girl*, illustrated by Chie Kutsuwada (Oxford: Guppy Books, 2021).
 
-[^4]: Julian Sedgwick, *Tsunami Girl*, illustrated by Chie Kutsuwada (Guppy Books, 2021). Confirm the publication details and page references against your copy.
+5. Junpoco, “『ペルソナ5』橋野 桂氏インタビュー。” [Interview with Katsura Hashino about Persona 5], *4Gamer*, August 20, 2016, https://www.4gamer.net/games/272/G027222/20160613013/; see also the English translation at Persona Central, “Persona 5 Director Katsura Hashino Interview About Development Process and Themes,” https://personacentral.com/persona-5-director-hashino-development-interview/.
 
-[^5]: Sedgwick, *Tsunami Girl*. Cite the relevant page(s) from your edition when discussing specific events.
+6. Atlus, *Persona 5* (PlayStation 3 and PlayStation 4, 2016).
 
-[^6]: Julian Sedgwick, “Tsunami Girl,” author website, accessed December 17, 2026, https://juliansedgwick.co.uk/books/tsunami_girl/.
+7. LY Corporation, “History of LINE,” accessed December 17, 2026, https://www.lycorp.co.jp/en/company/history/line/.
 
-[^7]: Hiromi Kawakami, “God Bless You, 2011,” translated by Ted Goossen and Motoyuki Shibata, *Granta*, June 2011, https://granta.com/god-bless-you-2011/. Check the edition assigned in your course for page-specific references and the publication details of the original Japanese text.
+8. Ryan Bushey, “How Japan’s Most Popular Messaging App Emerged from the 2011 Earthquake,” January 12, 2014, syndicated by Yahoo Finance, https://finance.yahoo.com/news/japans-most-popular-messaging-app-163907569.html.
 
-[^8]: Mihic, *Re-imagining Japan after Fukushima*, chap. 2. See also Tokita, “The Post-3/11 Quest for True Kizuna.”
+9. Hiromi Kawakami, *Kamisama 2011* (Kodansha, 2011)
 
-## Bibliography
+10. Sedgwick, *Tsunami Girl*, Text by Julian Sedgwick and illustrations by Chie Kutsuwada.
 
-Bestor, Theodore C. “Disasters, Natural and Unnatural: Reflections on March 11, 2011, and Its Aftermath.” *The Journal of Asian Studies* 72, no. 4 (November 2013): 763–82. https://doi.org/10.1017/S0021911813001770.
+11. Atlus, *Persona 5*. Key artwork.
 
-Kawakami, Hiromi. “God Bless You, 2011.” Translated by Ted Goossen and Motoyuki Shibata. *Granta*, June 2011. https://granta.com/god-bless-you-2011/.
-
-Mihic, Tamaki. *Re-imagining Japan after Fukushima*. Canberra: ANU Press, 2020. https://doi.org/10.22459/RJF.2020.
-
-Sedgwick, Julian. *Tsunami Girl*. Illustrated by Chie Kutsuwada. Guppy Books, 2021.
-
-Tokita, Tamaki. “The Post-3/11 Quest for True Kizuna—Shi no Tsubute by Wagō Ryōichi and Kamisama 2011 by Kawakami Hiromi.” *The Asia-Pacific Journal: Japan Focus* 13, issue 7, no. 7 (February 16, 2015). https://apjjf.org/2015/13/6/tamaki-tokita/4283.
-
----
 
 ## Further reading
 
@@ -182,47 +167,4 @@ Tokita, Tamaki. “The Post-3/11 Quest for True Kizuna—Shi no Tsubute by Wagō
 - [Theodore C. Bestor, “Disasters, Natural and Unnatural”](https://doi.org/10.1017/S0021911813001770)
 - [From “KAMISAMA” (Hiromi Kawakami) to “KAMISAMA 2011” : The changings of interpretation after〈3.11〉and the universe of the story](https://cir.nii.ac.jp/crid/1390294197693163904)
 
-<!--
-  FINAL CHECKS:
-  - Replace the prompts with your own analysis.
-  - Confirm the original Kamisama publication year against the edition/source assigned in class.
-  - Add page numbers for every quotation and close paraphrase from the primary texts.
-  - Verify the exact bibliographic details of your editions.
-  - Check whether notes and bibliography count toward your 2,000-word limit.
-  - Remove this comment and any remaining drafting prompts before submission.
--->
 
----
-
-## Notes
-
-[^1]: Author, *Title of Work* (Place of publication: Publisher, year), page number.
-
-## Bibliography
-
-Use the Chicago bibliography format required by your course. For example:
-
-- Surname, First Name. *Title of Book*. Place of publication: Publisher, year.
-- Surname, First Name. “Title of Article.” *Journal Title* volume, no. issue (year): page range. https://doi.org/example.
-
-<!--
-  IMAGE EXAMPLE:
-  Upload an image to assets/images/ and then use Alembic's figure include:
-
-  {% include figure.html
-     image="/assets/images/your-image.jpg"
-     caption="A descriptive caption. Include image credits where required."
-     position="center"
-  %}
-
-  LINK EXAMPLE:
-  [Link text](https://example.com)
-
-  CHICAGO FOOTNOTE EXAMPLE:
-  Add a footnote marker in the paragraph like this.[^2]
-  Then define it under the Notes heading:
-  [^2]: First Name Surname, *Book Title* (Publisher, year), 23.
-
-  For a shortened subsequent note, use:
-  [^3]: Surname, *Shortened Title*, 27.
--->
