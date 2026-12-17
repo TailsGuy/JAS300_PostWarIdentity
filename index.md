@@ -3,7 +3,7 @@ layout: page
 title: "3/11: Reverberations Beyond the Earth's Crust"
 subtitle: "A comparative reading of disaster, community, and the stories people tell"
 description: "A literature assignment considering Tsunami Girl, Kamisama, and Kamisama 2011 in the context of the 2011 Tōhoku disaster."
-feature_image: "/JAS300_PostWarIdentity/assets/images/images.jpg"
+feature_image: "/JAS300_PostWarIdentity/assets/images/tohoku_ya.jpg"
 ---
 
 <!--
@@ -28,6 +28,11 @@ So naturally, in the weeks and years that followed, Japanese society had to grap
 There's a type of story that can only be written while the iron's still hot. From writers who haven't had the time to have their raw emotion mature and ripe over time. Stories like this are extremely valuable, it allows the reader to be inserted in the immediate thought of the tragedy. Literatures that describe the feeling of the Titanic sinking, or being stuck in the roof of a building flooded from a Category 5 storm. Kamisama 2011 remixes the original Kamisama, in a stark way.
 
 In 1993/1994, Hiromi Kawakami debuted with "Kamisama", a light-hearted and surrealist short story about a woman whose neighbor happens to be a bear. It's a charming, short and sweet read that is greatly beloved. The story consists of the woman and the bear enjoying the day, eating snacks, walking around and retiring for the day. However, Kawakami returns almost twenty years later and distorts her work, making a new story with the same general structure but with haunting edits across the board.
+
+<figure>
+  <img src="{{ '/assets/images/71rvVu4yMoL._AC_UF1000,1000_QL80_.jpg' | relative_url }}"
+       alt="Persona 5 key art"
+       style="width: 100%; max-width: 750px; height: auto;">
 
 In Kamisama 2011, the woman and the bear still enjoy their leisure. However, this time around it is set in the year the incident. There is a difference in how things play out, before the woman leaves, she checks the *daily radiation* levels on the news. The implications are immediately understood. It promptly advises against children and pregnant women being outside. She puts on her protective wear and muses about the how much radiation she and the bear will be poisoned by, just from enjoying the day outside.
 
@@ -64,7 +69,7 @@ Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, an
 
 
 <figure>
-  <img src="{{ '/assets/images/images.jpg' | relative_url }}"
+  <img src="{{ '/assets/images/9hbxbzmyrdk71.jpg' | relative_url }}"
        alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
 
@@ -83,15 +88,20 @@ The Rise of LINE: When the earthquake hit, phone lines and and cellular voice ne
 
 An extremely revolutionary feature of LINE, was its ability to text and call people from their smartphones through an existing web data plan. As Business Insider puts this, it entails chatting over the internet rather than via the phone, thus users aren't charged for a phone call. At the time users either used e-mail for communication, or SMS services, which charged a fee for every message sent.
 
-## Conclusion
+<figure>
+  <img src="{{ '/assets/images/line.jpg' | relative_url }}"
+       alt="Persona 5 key art"
+       style="width: 100%; max-width: 750px; height: auto;">
 
-**Develop this section (approximately 150–200 words).**
+  <figcaption>
+    Line, the popular messaging app of choice in Japan
+    <span class="figure-credit">
+      Source: Getty Images
+    </span>
+    <sup>1</sup>
+  </figcaption>
+</figure>
 
-Return to the central question and explain what the comparison has shown. A strong conclusion should not merely repeat the plot summaries. Consider whether these works suggest that recovery requires more than physical reconstruction: it may also involve preserving memory, recognising unequal experiences, rebuilding relationships, and finding ways to live with lasting change.
-
-You might end by considering why stories remain important after a disaster. *Tsunami Girl* uses a young protagonist's journey and visual storytelling to explore survival and renewal; *Kamisama 2011* shows how a familiar story can become unfamiliar when its world is altered. Both invite readers to consider how catastrophe changes not only places and people, but also the meanings of ordinary experiences.
-
----
 
 ## Notes
 

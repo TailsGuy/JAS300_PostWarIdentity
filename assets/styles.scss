@@ -3,15 +3,16 @@
 
 @import "alembic";
 
-// Image captions
-figcaption {
-  font-size: 0.8rem;
+// Reduce the size of all figure captions
+figure figcaption {
+  font-size: 0.75rem !important;
   line-height: 1.5;
   color: #777;
 }
 
-.figure-credit {
+// Make source attributions smaller still
+figure figcaption .figure-credit {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.65rem !important;
   color: #999;
 }
