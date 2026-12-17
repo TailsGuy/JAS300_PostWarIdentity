@@ -1,0 +1,34 @@
+# Alembic theme configuration
+# Replace the title, description, and author details before publishing.
+
+remote_theme: daviddarnes/alembic@main
+
+title: "Literature Assignment"
+description: "A literary analysis and critical reflection."
+lang: en-US
+url: "" # Optional: https://YOUR-USERNAME.github.io
+baseurl: "" # For a project site, use "/REPOSITORY-NAME"
+
+author:
+  name: "Your Name"
+
+# Keep the navigation minimal for a single-article assignment.
+navigation_header:
+  - title: Article
+    url: /
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-feed
+
+# The theme's offline service worker is unnecessary for a one-off assignment.
+service_worker: false
+
+# Kramdown is Jekyll's Markdown processor. It supports footnotes.
+markdown: kramdown
+kramdown:
+  input: GFM
+  footnote_nr: 1
+
+# Do not add a trailing slash to baseurl.
