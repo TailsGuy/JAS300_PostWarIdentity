@@ -6,7 +6,9 @@ description: "A literature assignment considering Tsunami Girl, Kamisama, and Ka
 feature_image: "/JAS300_PostWarIdentity/assets/images/tohoku_ya.jpg"
 ---
 
-*Comparing Julian Sedgwick and Chie Kutsuwada's* Tsunami Girl *with Hiromi Kawakami's* Kamisama *and* Kamisama 2011.
+*Comparing Julian Sedgwick and Chie Kutsuwada's* Tsunami Girl *with Hiromi Kawakami's* Kamisama 2011.
+
+URL; https://tailsguy.github.io/JAS300_PostWarIdentity/
 
 ## Introduction
 
@@ -139,6 +141,13 @@ An extremely revolutionary feature of LINE, was its ability to text and call peo
 The differences in how we represent our tragedies give interesting stories.
 The reverberations of 3/11, have been described and displayed in various ways over the years, and our selections Kamisama 2011 and Tsunami Girl showcase opposites of the spectrum, yet excellency in showcasing their commonality.
 We also touch briefly on how this and other disasters have and go far beyond the texts themselves. They linger in the small things. They affect our creative processes, and even our communication methods.
+
+## Our decision to use code
+
+This article was made possible through FOSS software and code.
+You'll note that we used GitHub Pages, instead of the usual Google Pages or Canva, because we believe handmade code is a form that's being lost. There's a lot in the year 2026 going on with AI developments, a lot of it being incredible, however it's a serious toll on the environment, and importantly a toll on the creative mind as we resign our thought to a computer to think for us.
+
+For this, we've decided to hand-write our article, and also use GitHub Pages, a free hosting service that uses GitHub, a code repository, as its base. We use Jekyll for the theming, and Ruby/CSS/HTML for the code. We'll upload the code seperately from the PDF of this assignment.
 
 ## Notes & Bibliography
 
