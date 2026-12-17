@@ -29,13 +29,12 @@ In 1993/1994, Hiromi Kawakami debuted with "Kamisama", a light-hearted and surre
   <img src="{{ '/assets/images/71rvVu4yMoL._AC_UF1000,1000_QL80_.jpg' | relative_url }}"
        alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
-  <
-  figcaption>
+  <figcaption>
     The cover art for <em>Kamisama 2011</em>.
     <span class="figure-credit">
       Source: Kodansha
     </span>
-    <sup>1</sup>
+    <sup>9</sup>
   </figcaption>
 </figure>
 
@@ -66,13 +65,12 @@ Tsunami Girl's hybrid format works to its benefit. Perhaps in retrospect towards
   <img src="{{ '/assets/images/tsunami.jpg' | relative_url }}"
        alt="Persona 5 key art"
        style="width: 100%; max-width: 750px; height: auto;">
-  <
-  figcaption>
+  <figcaption>
     Some pages from <em>Tsunami Girl</em>.
     <span class="figure-credit">
       Sedgwick and Kutsuwada 
     </span>
-    <sup>1</sup>
+    <sup>10</sup>
   </figcaption>
 </figure>
 
@@ -108,7 +106,7 @@ Persona 5 ended up being acclaimed as one of the greatest games of the 2010s, an
     <span class="figure-credit">
       Source: Atlus, 2016, PlayStation 3 and PlayStation 4.
     </span>
-    <sup>1</sup>
+    <sup>11</sup>
   </figcaption>
 </figure>
 
