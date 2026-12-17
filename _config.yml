@@ -10,12 +10,13 @@ url: "" # Optional: https://YOUR-USERNAME.github.io
 baseurl: "" # For a project site, use "/REPOSITORY-NAME"
 
 author:
-  name: "Your Name"
+  name: "Joshua Strachan, Danik Vodnev"
 
 # Keep the navigation minimal for a single-article assignment.
 navigation_header:
   - title: Article
     url: /
+
 
 plugins:
   - jekyll-remote-theme
